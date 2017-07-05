@@ -15,7 +15,7 @@ Example code:
 </div>
 ```
 
-Available *`tr-c`* sizes:
+Available **`tr-c`** sizes:
 - 1
 - 1-1
 - from 1-2 to 2-2
