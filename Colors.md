@@ -14,4 +14,6 @@ Colors are optional part of Tranquillity. If you add **`tr-colorname`** class to
 - **`tr-purple`**
 - **`tr-lime`**
 - **`tr-red`**
+- **`tr-red`**
+- **`tr-red`**
 - **`tr-white`**
