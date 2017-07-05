@@ -13,7 +13,11 @@ Colors are optional part of Tranquillity. If you add **`tr-colorname`** class to
 - **`tr-crimson`**
 - **`tr-purple`**
 - **`tr-lime`**
-- **`tr-red`**
-- **`tr-red`**
-- **`tr-red`**
+- **`tr-lavender`**
+- **`tr-jeans`**
+- **`tr-orange`**
+- **`tr-violet`**
+- **`tr-pink`**
+- **`tr-dark-green`**
+- **`tr-black`**
 - **`tr-white`**
