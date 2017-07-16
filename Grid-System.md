@@ -1,5 +1,7 @@
 To start using grid system you need to put your element in a row. To do that you need to create **`div`** with **`tr-r`** class. To create grid element simply use **`tr-c`** with your size eg. **`tr-c-1-4`**.
 
+When you are using grid system you can specify device on which your element should be displayed by adding **`m-`** for mobile, **`t-`** for tablet, **`ms-`** for medium screen (1024px), **`ls-`** for large screen (1440px) and **`xs-`** for extra large screen (2560px) before **`tr-c`** eg. **`ls-tr-c-3-10`**.
+
 Example code:
 ```
 <div class="tr-r">
